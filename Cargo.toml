@@ -9,7 +9,7 @@ publish = false
 
 [dependencies]
 axum = { version = "=0.8.9", default-features = false, features = ["http1", "tokio"] }
-tokio = { version = "=1.54.1", features = ["rt-multi-thread", "macros", "net", "time", "sync"] }
+tokio = { version = "=1.54.2", features = ["rt-multi-thread", "macros", "net", "time", "sync"] }
 # TLS 를 넣지 않는다: 같은 기계의 API 만 http 로 부른다 (rustls 의 C 짓기·의존성을 피한다)
 reqwest = { version = "=0.13.5", default-features = false }
 # 새 판 답을 파이썬처럼 ASCII 로 쓰는 Formatter 가 Serialize 를 부른다 (modern.rs)
